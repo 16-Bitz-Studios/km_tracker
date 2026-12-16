@@ -239,3 +239,11 @@ TruckLedger now also includes **Data & backup → Automatic backup & device sync
 - Cloud auto-sync backups are limited to 250 MB per ZIP and are retained as historical revisions. Periodically export a local ZIP even if sync appears healthy. Google storage quotas still apply.
 
 **Start safely:** Export a full ZIP backup on the existing primary device, connect its Google account, confirm an initial cloud backup, and only then connect a second device. Review any first-time sync conflict before choosing the cloud copy. Do not uninstall an app or clear its storage until the records and receipts have been verified on the other device.
+
+### Oil change intervals & receipt-backed reminders (offline shell v29)
+
+- Open **Data → Oil change schedule** to enter the service interval, the kilometres of advance notice (initial suggestion: 200 km), and the odometer at the last oil change. A setup is optional; no reminder appears before configuration.
+- The Overview card uses the highest actual recorded odometer from trip starts, trip ends, and expenses, including personal driving and open trips. It never uses billed distance or reporting-period totals. The app cannot track unlogged mileage automatically.
+- At or within the configured warning distance, a reminder card opens on app startup or when returning to the app, and also when a saved reading first crosses the threshold. Later dismisses only that session; overdue reminders continue.
+- **Record oil change** opens a vehicle-cost form with Oil change selected. Enter the actual service date, odometer, cost, attach a photo/PDF receipt, and confirm completion. A valid confirmed expense and its receipt are committed together; the next due odometer is the confirmed service odometer plus your chosen interval. Older services do not supersede newer services. Removing the proof or deleting the confirmed expense causes the schedule to fall back to the preceding service or initial odometer.
+- Settings, confirmed expenses, audit history and original receipts are included in existing ZIP and optional Google Drive backups. No database migration or app reinstall is required.
