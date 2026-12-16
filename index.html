@@ -30,7 +30,7 @@
     #launch-splash .launch-slogan{font:500 13px/1.55 system-ui,sans-serif;color:#c9e2e4;text-align:center;margin:0}
     #launch-splash.is-exiting{opacity:0}
   </style>
-  <link rel="stylesheet" href="./style.css?v=27">
+  <link rel="stylesheet" href="./style.css?v=29">
   <title>TruckLedger</title>
 </head>
 <body>
@@ -93,6 +93,8 @@
     <button type="button" class="app-update-close" data-app-update-dismiss aria-label="Dismiss update reminder">✕</button>
   </div>
 
+  <dialog id="oil-reminder" aria-labelledby="oil-reminder-heading"><div class="oil-popup-body"></div></dialog>
+
   <div id="toast" role="status" aria-live="polite"></div>
   <script src="https://accounts.google.com/gsi/client" async></script>
   <script src="./cloud.js?v=28" defer></script>
@@ -105,6 +107,7 @@
   <script src="./tutorial.js?v=24" defer></script>
   <script src="./polish.js?v=23" defer></script>
   <script src="./splash.js?v=27" defer></script>
-  <script src="./app.js?v=28" defer></script>
+  <script src="./oil_change.js?v=29" defer></script>
+  <script src="./app.js?v=29" defer></script>
 </body>
 </html>
