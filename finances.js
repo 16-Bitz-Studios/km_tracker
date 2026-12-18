@@ -93,7 +93,7 @@ const FINANCES=(()=>{
    const record={id:idFor(year),year,through_date:through,amount_mode:'owner',km_amount:km,hours_amount:hours,fuel_amount:fuel,
       created_at:old?.created_at||new Date().toISOString(),updated_at:new Date().toISOString()};
    if(!confirm('Save YTD opening through '+through+'?\n\nTrips on or before this date will not add separate earnings to totals. They will not be deleted.'))return;
-   await writeWithAudit('settings',record,old);selectedYear=year;await refresh();toast('Opening YTD earnings saved');
+   await writeWithAudit('settings',record,old);selectedYear=year;await refresh();toast('Opening YTD earnings saved');if(typeof GUIDE!=='undefined')GUIDE.saved?.(form);
  }
  async function erase(year){
    const old=getYear(year);if(!old)return;
