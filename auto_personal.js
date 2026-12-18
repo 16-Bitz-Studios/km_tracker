@@ -116,7 +116,7 @@ const AUTO_PERSONAL=(()=>{
    const prev=config(),now=new Date().toISOString();
    await writeWithAudit('settings',{id:KEY,enabled:f.elements.enabled.checked,from_date:from,
      created_at:prev?.created_at||now,updated_at:now},prev);
-   await refresh();toast('Personal kilometre detection settings saved');
+   await refresh();toast('Personal kilometre detection settings saved');if(typeof GUIDE!=='undefined')GUIDE.saved?.(f);
   }catch(e){alert('Could not save settings: '+e.message);}
   finally{if(btn?.isConnected)btn.disabled=false;}
  });
