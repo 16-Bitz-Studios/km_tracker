@@ -30,7 +30,7 @@
     #launch-splash .launch-slogan{font:500 13px/1.55 system-ui,sans-serif;color:#c9e2e4;text-align:center;margin:0}
     #launch-splash.is-exiting{opacity:0}
   </style>
-  <link rel="stylesheet" href="./style.css?v=29">
+  <link rel="stylesheet" href="./style.css?v=30">
   <title>TruckLedger</title>
 </head>
 <body>
@@ -56,6 +56,7 @@
       <span id="offline-pill" class="pill">On-device</span>
     </header>
 
+    <div id="local-backup-alert" hidden role="alert"><span></span><button type="button" class="inline-link" data-nav="data">Open Data</button></div>
     <main id="content" tabindex="-1"></main>
 
     <nav class="tabbar" aria-label="Main navigation">
@@ -100,14 +101,15 @@
   <script src="./cloud.js?v=28" defer></script>
   <script src="./auto_sync.js?v=28" defer></script>
   <script src="./audit_pdf.js?v=20" defer></script>
-  <script src="./finances.js" defer></script>
+  <script src="./finances.js?v=30" defer></script>
   <script src="./trend.js?v=16" defer></script>
   <script src="./motion.js?v=26" defer></script>
-  <script src="./auto_personal.js?v=18" defer></script>
-  <script src="./tutorial.js?v=24" defer></script>
+  <script src="./auto_personal.js?v=30" defer></script>
+  <script src="./tutorial.js?v=30" defer></script>
   <script src="./polish.js?v=23" defer></script>
   <script src="./splash.js?v=27" defer></script>
   <script src="./oil_change.js?v=29" defer></script>
-  <script src="./app.js?v=29" defer></script>
+  <script src="./local_backup.js?v=30" defer></script>
+  <script src="./app.js?v=30" defer></script>
 </body>
 </html>
