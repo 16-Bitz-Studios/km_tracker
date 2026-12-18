@@ -70,7 +70,7 @@ const snap=(trips=[],expenses=[],receipts=[])=>oil.snapshot(schedule,trips,expen
  // Existing app uses a single transaction for expense, binary receipt and audit.
  const app=source('app.js'),html=source('index.html'),sw=source('sw.js');
  assert.match(app,/OIL_CHANGE\.confirmExpense\(f,e,newReceipt\);\s*\/\/ Commit expense and any receipt changes atomically\.\s*await new Promise\(\(resolve,reject\)=>\{const tx=state\.db\.transaction\(\['expenses','receipts','audit'\],'readwrite'\)/);
- assert.match(app,/settings:state\.settings,audit:state\.audit,receipts:receiptManifest/);
+ assert.match(app,/settings:snapshot\.settings,audit:snapshot\.audit,receipts:receiptManifest/);
  assert.match(app,/OIL_CHANGE\.check\(\);if\(typeof TRUCK_SYNC/);
  assert.match(html,/oil_change\.js\?v=29/);assert.match(sw,/oil_change\.js\?v=29/);
  console.log('Oil change regression tests passed: thresholds, actual odometers, invalid inputs, receipt confirmation, foreground reminder, reset and missing proof, and backup wiring.');
