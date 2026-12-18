@@ -785,3 +785,34 @@ dialog[open] .dialog-wrap{animation:none!important}
 .oil-popup-body .oil-headline,.oil-popup-body .oil-progress,.oil-popup-body .oil-readings,.oil-popup-body .hint{margin:3px 0}
 .oil-popup-body .btn{margin-top:3px}
 @media(max-width:350px){.oil-popup-body{padding:17px}}
+
+/* Inline coach: follows the real form without covering navigation or keyboard. */
+.guide-coach{border:1px solid #499c8e;background:linear-gradient(130deg,#1c4246,#182e42 82%);border-radius:17px;padding:15px;margin:0 0 14px;color:var(--text);scroll-margin-top:12px;box-shadow:0 5px 22px #07182355}
+.coach-top{display:flex;align-items:center;gap:8px;margin:0 0 8px}
+.coach-label{font-size:10px;font-weight:800;letter-spacing:1.05px;color:#9ef2d8;flex:1}
+.coach-count{font-size:11px;color:#d2ebec;font-variant-numeric:tabular-nums;font-weight:750}
+.coach-pause{min-height:36px;background:#223b4b;color:#dae9ef;border:1px solid #456875;border-radius:9px;padding:5px 9px;font-weight:750;font-size:12px}
+.coach-progress{height:5px;background:#385360;border-radius:20px;overflow:hidden;margin:0 0 13px}
+.coach-progress span{display:block;height:100%;border-radius:inherit;background:#80e3c7}
+.guide-coach h2{font-size:20px;line-height:1.2;letter-spacing:-.4px;margin:7px 0}
+.guide-coach p{margin:0;color:#d0e1e6;font-size:13px;line-height:1.5}
+.coach-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px}
+.coach-actions .btn{min-height:44px;flex:1;min-width:72px}
+.coach-actions .btn:not(.secondary){flex:2}
+.coach-success{color:#a7f3d4;font-size:12px;font-weight:730;margin:8px 0}
+.coach-mode{display:inline-block;background:#2b4d4a;border:1px solid #67a497;color:#b9f8e2;font-size:10px;font-weight:850;letter-spacing:.3px;border-radius:7px;padding:5px 8px;margin:4px 0}
+.guide-target input:not([type=checkbox]),.guide-target select{border-color:#5bbba7;box-shadow:0 0 0 1px #5bbba722}
+.guide-field-hint{color:#a8e6d5;font-size:12px;line-height:1.45;margin:6px 0 0;padding-left:9px;border-left:2px solid #66bdaa}
+.checkrow.guide-target{flex-wrap:wrap;border-color:#5bbba7}
+.checkrow .guide-field-hint{flex:1 0 100%;margin-top:0}
+.guide-install{border:1px solid #395866;border-radius:13px;padding:12px 13px;color:#c9e6e2;font-size:13px;line-height:1.5}
+.guide-install summary{font-weight:750;cursor:pointer}
+.guide-install p{margin:9px 0 0;color:#bacfd8}
+@media(max-width:370px){.guide-coach{padding:12px}.coach-label{letter-spacing:.5px;font-size:9px}}
+
+.local-backup-card .data-buttons{margin:14px 0 8px}
+.local-backup-status{font-size:12px;line-height:1.5;color:#a9e8cc;background:#1c3d3a;border:1px solid #3b6860;border-radius:11px;padding:10px}
+.local-folder{margin:14px 0;padding-top:13px;border-top:1px solid var(--line)}
+#local-backup-alert[hidden]{display:none!important}
+#local-backup-alert{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 16px 12px;background:#453727;border:1px solid #785936;border-radius:12px;padding:8px 11px;color:#ffe4b8;font-size:12px}
+#local-backup-alert button{white-space:nowrap}
